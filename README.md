@@ -1,6 +1,6 @@
 # zshell
 
-A desktop shell for Windows 11 by ZWORKS Technologies: a top bar with a dynamic island, a dock, a launcher, notifications, a system tray, a focus timer, live wallpapers and more.
+A desktop shell for Windows 11 by [ZWORKS Technologies](https://zworks.dev): a top bar with a dynamic island, a dock, a launcher, notifications, a system tray, a focus timer, live wallpapers and more.
 
 This page only hosts the installer for testers. Download it from **Releases**.
 
@@ -17,4 +17,4 @@ This page only hosts the installer for testers. Download it from **Releases**.
 - Window tiling needs GlazeWM (free, glzr.io). Everything else works without it.
 - To remove it: Settings, Apps, zshell, Uninstall.
 
-ZWORKS Technologies, Dubai
+[ZWORKS Technologies](https://zworks.dev), Dubai. More about zshell: [zworks.dev/work/zshell](https://zworks.dev/work/zshell)
